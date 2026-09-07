@@ -18,5 +18,5 @@ public partial class Country
     public string? Name { get; set; }
 
     [InverseProperty("IdCountryNavigation")]
-    public virtual ICollection<Region> Regions { get; set; } = new List<Region>();
+    public virtual ICollection<Region> Regions { get; set; } = [];
 }

@@ -21,5 +21,5 @@ public partial class Discount
     public float? DiscountPercent { get; set; }
 
     [InverseProperty("IdDiscountNavigation")]
-    public virtual ICollection<Product> Products { get; set; } = new List<Product>();
+    public virtual ICollection<Product> Products { get; set; } = [];
 }

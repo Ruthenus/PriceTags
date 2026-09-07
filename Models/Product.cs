@@ -36,7 +36,7 @@ public partial class Product
     public int? IdDiscount { get; set; }
 
     [InverseProperty("IdProductNavigation")]
-    public virtual ICollection<Delivery> Deliveries { get; set; } = new List<Delivery>();
+    public virtual ICollection<Delivery> Deliveries { get; set; } = [];
 
     [ForeignKey("IdCategory")]
     [InverseProperty("Products")]
@@ -55,5 +55,5 @@ public partial class Product
     public virtual Producer? IdProducerNavigation { get; set; }
 
     [InverseProperty("IdProductNavigation")]
-    public virtual ICollection<Warranty> Warranties { get; set; } = new List<Warranty>();
+    public virtual ICollection<Warranty> Warranties { get; set; } = [];
 }

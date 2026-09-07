@@ -28,5 +28,5 @@ public partial class Ordering
     public short? MinOrderQuantity { get; set; }
 
     [InverseProperty("IdOrderingNavigation")]
-    public virtual ICollection<Product> Products { get; set; } = new List<Product>();
+    public virtual ICollection<Product> Products { get; set; } = [];
 }

@@ -18,5 +18,5 @@ public partial class Category
     public string? Name { get; set; }
 
     [InverseProperty("IdCategoryNavigation")]
-    public virtual ICollection<Product> Products { get; set; } = new List<Product>();
+    public virtual ICollection<Product> Products { get; set; } = [];
 }

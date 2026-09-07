@@ -25,5 +25,5 @@ public partial class Producer
     public virtual Address? IdAddressNavigation { get; set; }
 
     [InverseProperty("IdProducerNavigation")]
-    public virtual ICollection<Product> Products { get; set; } = new List<Product>();
+    public virtual ICollection<Product> Products { get; set; } = [];
 }

@@ -21,7 +21,7 @@ public partial class Supplier
     public int? IdAddress { get; set; }
 
     [InverseProperty("IdSupplierNavigation")]
-    public virtual ICollection<Delivery> Deliveries { get; set; } = new List<Delivery>();
+    public virtual ICollection<Delivery> Deliveries { get; set; } = [];
 
     [ForeignKey("IdAddress")]
     [InverseProperty("Suppliers")]

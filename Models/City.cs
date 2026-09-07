@@ -21,7 +21,7 @@ public partial class City
     public int? IdRegion { get; set; }
 
     [InverseProperty("IdCityNavigation")]
-    public virtual ICollection<Address> Addresses { get; set; } = new List<Address>();
+    public virtual ICollection<Address> Addresses { get; set; } = [];
 
     [ForeignKey("IdRegion")]
     [InverseProperty("Cities")]

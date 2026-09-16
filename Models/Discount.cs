@@ -18,6 +18,7 @@ public partial class Discount
     public string? Name { get; set; }
 
     [Column("discount_percent")]
+    [Range(0, 100, ErrorMessage = "Відсоток знижки має бути від 0 до 100")]
     public float? DiscountPercent { get; set; }
 
     [InverseProperty("IdDiscountNavigation")]

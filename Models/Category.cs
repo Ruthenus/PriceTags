@@ -19,4 +19,6 @@ public partial class Category
 
     [InverseProperty("IdCategoryNavigation")]
     public virtual ICollection<Product> Products { get; set; } = [];
+
+    public virtual ICollection<Standard> Standards { get; set; } = []; 
 }

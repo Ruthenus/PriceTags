@@ -26,4 +26,6 @@ public partial class Producer
 
     [InverseProperty("IdProducerNavigation")]
     public virtual ICollection<Product> Products { get; set; } = [];
+
+    public virtual ICollection<Certificate> Certificates { get; set; } = [];
 }

@@ -19,4 +19,6 @@ public partial class Country
 
     [InverseProperty("IdCountryNavigation")]
     public virtual ICollection<Region> Regions { get; set; } = [];
+
+    public virtual ICollection<Market> Markets { get; set; } = [];
 }

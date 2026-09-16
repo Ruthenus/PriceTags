@@ -22,6 +22,8 @@ public partial class PriceTagsDbContext : DbContext
 
     public virtual DbSet<Category> Categories { get; set; }
 
+    public virtual DbSet<Certificate> Certificates { get; set; }
+
     public virtual DbSet<City> Cities { get; set; }
 
     public virtual DbSet<Country> Countries { get; set; }
@@ -30,6 +32,10 @@ public partial class PriceTagsDbContext : DbContext
 
     public virtual DbSet<Discount> Discounts { get; set; }
 
+    public virtual DbSet<Label> Labels { get; set; }
+
+    public virtual DbSet<Market> Markets { get; set; }
+
     public virtual DbSet<Ordering> Orderings { get; set; }
 
     public virtual DbSet<Producer> Producers { get; set; }
@@ -37,6 +43,10 @@ public partial class PriceTagsDbContext : DbContext
     public virtual DbSet<Product> Products { get; set; }
 
     public virtual DbSet<Region> Regions { get; set; }
+
+    public virtual DbSet<Service> Services { get; set; }
+
+    public virtual DbSet<Standard> Standards { get; set; }
 
     public virtual DbSet<Supplier> Suppliers { get; set; }
 
@@ -54,11 +64,16 @@ public partial class PriceTagsDbContext : DbContext
         // d — dependent (залежна сутність, містить Foreign Key)
         // p — principal (головна сутність, містить Primary Key)
 
+        // Зв'язки "один до багатьох"
+
         modelBuilder.Entity<Address>()
             .HasOne(d => d.IdCityNavigation)
             .WithMany(p => p.Addresses)
+            .HasForeignKey(d => d.IdCity)
+            .OnDelete(DeleteBehavior.Restrict)
             .HasConstraintName("FK_Address_City");
-
+        // https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.deletebehavior
+        // https://learn.microsoft.com/en-us/ef/core/saving/cascade-delete
         modelBuilder.Entity<City>()
             .HasOne(d => d.IdRegionNavigation)
             .WithMany(p => p.Cities)

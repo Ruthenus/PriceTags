@@ -14,10 +14,10 @@ public partial class Delivery
     public int Id { get; set; }
 
     [Column("id_product")]
-    public int? IdProduct { get; set; }
+    public int IdProduct { get; set; }
 
     [Column("id_supplier")]
-    public int? IdSupplier { get; set; }
+    public int IdSupplier { get; set; }
 
     [Column("price_EUR", TypeName = "money")]
     public decimal? PriceEur { get; set; }
@@ -30,9 +30,9 @@ public partial class Delivery
 
     [ForeignKey("IdProduct")]
     [InverseProperty("Deliveries")]
-    public virtual Product? IdProductNavigation { get; set; }
+    public required virtual Product IdProductNavigation { get; set; }
 
     [ForeignKey("IdSupplier")]
     [InverseProperty("Deliveries")]
-    public virtual Supplier? IdSupplierNavigation { get; set; }
+    public required virtual Supplier IdSupplierNavigation { get; set; }
 }

@@ -21,17 +21,15 @@ public partial class Address
     public string? Street { get; set; }
 
     [Column("id_city")]
-    public int? IdCity { get; set; }
+    public int IdCity { get; set; }
 
     [ForeignKey("IdCity")]
     [InverseProperty("Addresses")]
-    public virtual City? IdCityNavigation { get; set; }
+    public required virtual City IdCityNavigation { get; set; }
     // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/mapping-attributes#inversepropertyattribute
     // https://stackoverflow.com/questions/40480601/what-is-difference-between-inverse-property-and-foreign-key-in-entity-framework
 
-    [InverseProperty("IdAddressNavigation")]
     public virtual ICollection<Producer> Producers { get; set; } = [];
 
-    [InverseProperty("IdAddressNavigation")]
     public virtual ICollection<Supplier> Suppliers { get; set; } = [];
 }

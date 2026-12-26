@@ -19,7 +19,7 @@ public partial class Product
     public string? ProductType { get; set; }
 
     [Column("id_category")]
-    public int? IdCategory { get; set; }
+    public int IdCategory { get; set; }
 
     [Column("price_EUR", TypeName = "money")]
     [Range(0, float.MaxValue, ErrorMessage = "Ціна не може бути від'ємною!")]
@@ -30,7 +30,7 @@ public partial class Product
     public int? Quantity { get; set; }
 
     [Column("id_producer")]
-    public int? IdProducer { get; set; }
+    public int IdProducer { get; set; }
 
     [Column("id_ordering")]
     public int? IdOrdering { get; set; }

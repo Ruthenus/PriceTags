@@ -52,8 +52,8 @@ public partial class PriceTagsDbContext : DbContext
 
     public virtual DbSet<Warranty> Warranties { get; set; }
 
-    protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
-        => optionsBuilder.UseSqlServer("Name=ConnectionStrings:PriceTagsDb");
+    // protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+    //    => optionsBuilder.UseSqlServer("Name=ConnectionStrings:PriceTagsDb");
 
     // https://learn.microsoft.com/en-us/ef/ef6/modeling/code-first/fluent/types-and-properties
     // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/conventions
@@ -64,70 +64,139 @@ public partial class PriceTagsDbContext : DbContext
         // d — dependent (залежна сутність, містить Foreign Key)
         // p — principal (головна сутність, містить Primary Key)
 
-        // Зв'язки "один до багатьох"
+        // Зв'язки "один до багатьох" (1:N) з контролем видалення
 
+        // Address -> City
         modelBuilder.Entity<Address>()
             .HasOne(d => d.IdCityNavigation)
             .WithMany(p => p.Addresses)
             .HasForeignKey(d => d.IdCity)
-            .OnDelete(DeleteBehavior.Restrict)
+            .OnDelete(DeleteBehavior.Restrict)  // ON DELETE NO ACTION
+            // Заборона видалення батьківського запису, якщо є дочірні
+            // Каскадне видалення не відбувається
             .HasConstraintName("FK_Address_City");
         // https://learn.microsoft.com/en-us/dotnet/api/microsoft.entityframeworkcore.deletebehavior
         // https://learn.microsoft.com/en-us/ef/core/saving/cascade-delete
+
+        // City -> Region
         modelBuilder.Entity<City>()
             .HasOne(d => d.IdRegionNavigation)
             .WithMany(p => p.Cities)
+            .HasForeignKey(d => d.IdRegion)
+            .OnDelete(DeleteBehavior.Restrict)
             .HasConstraintName("FK_City_Region");
 
+        // Delivery -> Product
         modelBuilder.Entity<Delivery>()
             .HasOne(d => d.IdProductNavigation)
             .WithMany(p => p.Deliveries)
+            .HasForeignKey(d => d.IdProduct)
+            .OnDelete(DeleteBehavior.Cascade)
+            // автоматично видаляє дочірні записи
+            // якщо товар видаляється — видаляємо поставки
             .HasConstraintName("FK_Delivery_Product");
 
+        // Delivery -> Supplier
         modelBuilder.Entity<Delivery>()
             .HasOne(d => d.IdSupplierNavigation)
             .WithMany(p => p.Deliveries)
+            .HasForeignKey(d => d.IdSupplier)
+            .OnDelete(DeleteBehavior.Restrict)
             .HasConstraintName("FK_Delivery_Supplier");
 
-        modelBuilder.Entity<Producer>()
-            .HasOne(d => d.IdAddressNavigation)
-            .WithMany(p => p.Producers)
-            .HasConstraintName("FK_Producer_Address");
-
+        // Product -> Category
         modelBuilder.Entity<Product>()
             .HasOne(d => d.IdCategoryNavigation)
             .WithMany(p => p.Products)
+            .HasForeignKey(d => d.IdCategory)
+            .OnDelete(DeleteBehavior.Restrict)
             .HasConstraintName("FK_Product_Category");
 
+        // Product -> Discount
         modelBuilder.Entity<Product>()
             .HasOne(d => d.IdDiscountNavigation)
             .WithMany(p => p.Products)
+            .HasForeignKey(d => d.IdDiscount)
+            .OnDelete(DeleteBehavior.SetNull)
+            // встановлює зовнішній ключ у NULL
+            // знижка зникла — просто прибираємо посилання
             .HasConstraintName("FK_Product_Discount");
 
+        // Product -> Ordering
         modelBuilder.Entity<Product>()
             .HasOne(d => d.IdOrderingNavigation)
             .WithMany(p => p.Products)
+            .HasForeignKey(d => d.IdOrdering)
+            .OnDelete(DeleteBehavior.SetNull)
             .HasConstraintName("FK_Product_Ordering");
 
+        // Product -> Producer
         modelBuilder.Entity<Product>()
             .HasOne(d => d.IdProducerNavigation)
             .WithMany(p => p.Products)
+            .HasForeignKey(d => d.IdProducer)
+            .OnDelete(DeleteBehavior.Restrict)
             .HasConstraintName("FK_Product_Producer");
 
+        // Region -> Country
         modelBuilder.Entity<Region>()
             .HasOne(d => d.IdCountryNavigation)
             .WithMany(p => p.Regions)
+            .HasForeignKey(d => d.IdCountry)
+            .OnDelete(DeleteBehavior.Restrict)
             .HasConstraintName("FK_Region_Country");
 
-        modelBuilder.Entity<Supplier>()
-            .HasOne(d => d.IdAddressNavigation)
-            .WithMany(p => p.Suppliers)
-            .HasConstraintName("FK_Supplier_Address");
-
+        // Warranty -> Product
         modelBuilder.Entity<Warranty>()
             .HasOne(d => d.IdProductNavigation)
             .WithMany(p => p.Warranties)
+            .HasForeignKey(d => d.IdProduct)
+            .OnDelete(DeleteBehavior.Cascade)
             .HasConstraintName("FK_Warranty_Product");
+
+        // Зв'язки "багато до багатьох" (M:N)
+
+        // Product <-> Label
+        modelBuilder.Entity<Product>()
+            .HasMany(p => p.Labels)
+            .WithMany(l => l.Products)
+            .UsingEntity(j => j.ToTable("ProductLabel"));
+
+        // Producer <-> Address
+        modelBuilder.Entity<Producer>()
+            .HasMany(p => p.Addresses)
+            .WithMany(a => a.Producers)
+            .UsingEntity(j => j.ToTable("ProducerAddress"));
+
+        // Supplier <-> Address
+        modelBuilder.Entity<Supplier>()
+            .HasMany(s => s.Addresses)
+            .WithMany(a => a.Suppliers)
+            .UsingEntity(j => j.ToTable("SupplierAddress"));
+
+        // Producer <-> Certificate
+        modelBuilder.Entity<Producer>()
+            .HasMany(p => p.Certificates)
+            .WithMany(c => c.Producers)
+            .UsingEntity(j => j.ToTable("ProducerCertificate"));
+
+        // Supplier <-> Service
+        modelBuilder.Entity<Supplier>()
+            .HasMany(s => s.Services)
+            .WithMany(sv => sv.Suppliers)
+            .UsingEntity(j => j.ToTable("SupplierService"));
+
+        // Category <-> Standard
+        modelBuilder.Entity<Category>()
+            .HasMany(c => c.Standards)
+            .WithMany(st => st.Categories)
+            .UsingEntity(j => j.ToTable("CategoryStandard"));
+
+        // Country <-> Market
+        modelBuilder.Entity<Country>()
+            .HasMany(c => c.Markets)
+            .WithMany(m => m.Countries)
+            .UsingEntity(j => j.ToTable("CountryMarket"));
 
         OnModelCreatingPartial(modelBuilder);
     }

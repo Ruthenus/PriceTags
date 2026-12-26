@@ -14,7 +14,7 @@ public partial class Warranty
     public int Id { get; set; }
 
     [Column("id_product")]
-    public int? IdProduct { get; set; }
+    public int IdProduct { get; set; }
 
     [Column("price_EUR", TypeName = "money")]
     public decimal? PriceEur { get; set; }
@@ -27,5 +27,5 @@ public partial class Warranty
 
     [ForeignKey("IdProduct")]
     [InverseProperty("Warranties")]
-    public virtual Product? IdProductNavigation { get; set; }
+    public required virtual Product IdProductNavigation { get; set; }
 }

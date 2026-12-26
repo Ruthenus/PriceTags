@@ -17,8 +17,10 @@ public partial class Country
     [StringLength(50)]
     public string? Name { get; set; }
 
+    // Один-до-багатьох: країна має багато регіонів
     [InverseProperty("IdCountryNavigation")]
     public virtual ICollection<Region> Regions { get; set; } = [];
 
+    // Багато-до-багатьох з ринками збуту
     public virtual ICollection<Market> Markets { get; set; } = [];
 }

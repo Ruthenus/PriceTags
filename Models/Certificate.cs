@@ -27,5 +27,6 @@ public partial class Certificate
     [Column("valid_until")]
     public DateOnly? ValidUntil { get; set; }
 
+    // Багато-до-багатьох з виробниками
     public virtual ICollection<Producer> Producers { get; set; } = [];
 }

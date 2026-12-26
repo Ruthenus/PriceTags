@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace PriceTags.Models;
 
+// Основна сутність товару
 [Table("Product")]
 [Comment("Основна таблиця товарів")]
 public partial class Product
@@ -18,6 +19,7 @@ public partial class Product
     [StringLength(50)]
     public string? ProductType { get; set; }
 
+    // Обов'язковий зовнішній ключ на категорію
     [Column("id_category")]
     public int IdCategory { get; set; }
 
@@ -29,15 +31,19 @@ public partial class Product
     [Range(0, int.MaxValue)]
     public int? Quantity { get; set; }
 
+    // Обов'язковий зовнішній ключ на виробника
     [Column("id_producer")]
     public int IdProducer { get; set; }
 
+    // Необов'язкові зовнішні ключі
+    // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/one-to-many
     [Column("id_ordering")]
     public int? IdOrdering { get; set; }
 
     [Column("id_discount")]
     public int? IdDiscount { get; set; }
 
+    // Один-до-багатьох: товар має багато поставок
     [InverseProperty("IdProductNavigation")]
     public virtual ICollection<Delivery> Deliveries { get; set; } = [];
 
@@ -57,8 +63,10 @@ public partial class Product
     [InverseProperty("Products")]
     public virtual Producer? IdProducerNavigation { get; set; }
 
+    // Один-до-багатьох: товар має багато гарантій
     [InverseProperty("IdProductNavigation")]
     public virtual ICollection<Warranty> Warranties { get; set; } = [];
 
+    // Багато-до-багатьох з мітками
     public virtual ICollection<Label> Labels { get; set; } = [];
 }

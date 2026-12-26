@@ -23,5 +23,6 @@ public partial class Market
     [StringLength(200)]
     public string? Description { get; set; }
 
+    // Багато-до-багатьох з країнами
     public virtual ICollection<Country> Countries { get; set; } = [];
 }

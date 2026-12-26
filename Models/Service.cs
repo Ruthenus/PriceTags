@@ -23,5 +23,6 @@ public partial class Service
     [StringLength(250)]
     public string? Description { get; set; }
 
+    // Багато-до-багатьох з постачальниками
     public virtual ICollection<Supplier> Suppliers { get; set; } = [];
 }

@@ -17,10 +17,13 @@ public partial class Supplier
     [StringLength(50)]
     public string? Name { get; set; }
 
+    // Один-до-багатьох: постачальник має багато поставок
     [InverseProperty("IdSupplierNavigation")]
     public virtual ICollection<Delivery> Deliveries { get; set; } = [];
 
+    // Багато-до-багатьох з послугами
     public virtual ICollection<Service> Services { get; set; } = [];
 
+    // Багато-до-багатьох з адресами
     public virtual ICollection<Address> Addresses { get; set; } = [];
 }

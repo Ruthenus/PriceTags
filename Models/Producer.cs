@@ -17,10 +17,13 @@ public partial class Producer
     [StringLength(50)]
     public string? Name { get; set; }
 
+    // Один-до-багатьох: виробник має багато товарів
     [InverseProperty("IdProducerNavigation")]
     public virtual ICollection<Product> Products { get; set; } = [];
 
+    // Багато-до-багатьох з сертифікатами
     public virtual ICollection<Certificate> Certificates { get; set; } = [];
 
+    // Багато-до-багатьох з адресами
     public virtual ICollection<Address> Addresses { get; set; } = [];
 }

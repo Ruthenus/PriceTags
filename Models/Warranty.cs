@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace PriceTags.Models;
 
+// Гарантійний запис для товару
 [Table("Warranty")]
 public partial class Warranty
 {
@@ -13,6 +14,7 @@ public partial class Warranty
     [Column("id")]
     public int Id { get; set; }
 
+    // Обов'язковий зовнішній ключ на товар
     [Column("id_product")]
     public int IdProduct { get; set; }
 

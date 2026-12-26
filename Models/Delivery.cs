@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace PriceTags.Models;
 
+// Поставка товару від постачальника
 [Table("Delivery")]
 public partial class Delivery
 {
@@ -13,6 +14,7 @@ public partial class Delivery
     [Column("id")]
     public int Id { get; set; }
 
+    // Обов'язкові зовнішні ключі
     [Column("id_product")]
     public int IdProduct { get; set; }
 

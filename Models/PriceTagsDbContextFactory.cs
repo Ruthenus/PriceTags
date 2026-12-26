@@ -3,6 +3,9 @@ using Microsoft.EntityFrameworkCore.Design;
 
 namespace PriceTags.Models;
 
+// Фабрика для design-time операцій (міграції, scaffolding)
+// https://learn.microsoft.com/en-us/ef/core/cli/dbcontext-creation
+
 public class PriceTagsDbContextFactory : 
     IDesignTimeDbContextFactory<PriceTagsDbContext>
 {

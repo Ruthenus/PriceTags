@@ -24,5 +24,6 @@ public partial class Standard
     [Comment("Повна назва стандарту")]
     public string? Name { get; set; }
 
+    // Багато-до-багатьох з категоріями
     public virtual ICollection<Category> Categories { get; set; } = [];
 }

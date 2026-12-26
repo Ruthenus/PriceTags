@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace PriceTags.Models;
 
+// Необов'язкова знижка, яку можна застосувати до товарів
 [Table("Discount")]
 public partial class Discount
 {
@@ -21,6 +22,7 @@ public partial class Discount
     [Range(0, 100, ErrorMessage = "Відсоток знижки має бути від 0 до 100")]
     public float? DiscountPercent { get; set; }
 
+    // Один-до-багатьох (з боку товару — необов'язковий)
     [InverseProperty("IdDiscountNavigation")]
     public virtual ICollection<Product> Products { get; set; } = [];
 }

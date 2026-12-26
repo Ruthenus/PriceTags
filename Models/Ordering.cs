@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace PriceTags.Models;
 
+// Необов'язковий варіант замовлення / упаковки для товарів
 [Table("Ordering")]
 public partial class Ordering
 {
@@ -27,6 +28,7 @@ public partial class Ordering
     [Column("min_order_quantity")]
     public short? MinOrderQuantity { get; set; }
 
+    // Один-до-багатьох (з боку товару — необов'язковий)
     [InverseProperty("IdOrderingNavigation")]
     public virtual ICollection<Product> Products { get; set; } = [];
 }

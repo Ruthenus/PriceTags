@@ -6,6 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace PriceTags.Models;
 
+// Мітка / тег для товарів
 [Table("Label")]
 public partial class Label
 {
@@ -25,5 +26,6 @@ public partial class Label
     [Comment("Колір мітки у форматі #RRGGBB")]
     public string? ColorHex { get; set; }
 
+    // Багато-до-багатьох з товарами
     public virtual ICollection<Product> Products { get; set; } = [];
 }

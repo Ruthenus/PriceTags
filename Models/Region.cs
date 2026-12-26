@@ -17,9 +17,11 @@ public partial class Region
     [StringLength(50)]
     public string? Name { get; set; }
 
+    // Обов'язковий зовнішній ключ на країну
     [Column("id_country")]
     public int IdCountry { get; set; }
 
+    // Один-до-багатьох: регіон має багато міст
     [InverseProperty("IdRegionNavigation")]
     public virtual ICollection<City> Cities { get; set; } = [];
 

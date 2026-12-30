@@ -19,7 +19,8 @@ public partial class City
 
     // Обов'язковий зовнішній ключ на регіон
     [Column("id_region")]
-    public int? IdRegion { get; set; }
+    public int IdRegion { get; set; }
+    // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/conventions
 
     // Один-до-багатьох: місто має багато адрес
     [InverseProperty("IdCityNavigation")]
@@ -27,5 +28,5 @@ public partial class City
 
     [ForeignKey("IdRegion")]
     [InverseProperty("Cities")]
-    public virtual Region? IdRegionNavigation { get; set; }
+    public required virtual Region IdRegionNavigation { get; set; }
 }

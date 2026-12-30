@@ -21,6 +21,7 @@ public partial class Discount
     [Column("discount_percent")]
     [Range(0, 100, ErrorMessage = "Відсоток знижки має бути від 0 до 100")]
     public float? DiscountPercent { get; set; }
+    // https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.rangeattribute
 
     // Один-до-багатьох (з боку товару — необов'язковий)
     [InverseProperty("IdDiscountNavigation")]

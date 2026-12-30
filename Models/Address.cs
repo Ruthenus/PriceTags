@@ -31,6 +31,7 @@ public partial class Address
     [ForeignKey("IdCity")]
     [InverseProperty("Addresses")]
     public required virtual City IdCityNavigation { get; set; }
+    // https://learn.microsoft.com/en-us/ef/core/miscellaneous/nullable-reference-types#required-navigation-properties
     // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/conventions
     // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/mapping-attributes#inversepropertyattribute
     // https://stackoverflow.com/questions/40480601/what-is-difference-between-inverse-property-and-foreign-key-in-entity-framework

@@ -18,6 +18,7 @@ public partial class Certificate
     [StringLength(100)]
     [Required]
     public string Name { get; set; } = null!; // ISO 9001, CE, RoHS тощо
+    // https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.requiredattribute
 
     [Column("issued_by")]
     [StringLength(100)]
@@ -26,6 +27,7 @@ public partial class Certificate
 
     [Column("valid_until")]
     public DateOnly? ValidUntil { get; set; }
+    // https://learn.microsoft.com/en-us/dotnet/api/system.dateonly
 
     // Багато-до-багатьох з виробниками
     public virtual ICollection<Producer> Producers { get; set; } = [];

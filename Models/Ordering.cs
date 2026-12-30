@@ -27,6 +27,7 @@ public partial class Ordering
 
     [Column("min_order_quantity")]
     public short? MinOrderQuantity { get; set; }
+    // https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types
 
     // Один-до-багатьох (з боку товару — необов'язковий)
     [InverseProperty("IdOrderingNavigation")]

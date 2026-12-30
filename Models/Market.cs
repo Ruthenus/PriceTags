@@ -24,5 +24,6 @@ public partial class Market
     public string? Description { get; set; }
 
     // Багато-до-багатьох з країнами
+    // https://learn.microsoft.com/en-us/ef/core/modeling/relationships/many-to-many
     public virtual ICollection<Country> Countries { get; set; } = [];
 }

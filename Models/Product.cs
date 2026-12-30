@@ -49,7 +49,7 @@ public partial class Product
 
     [ForeignKey("IdCategory")]
     [InverseProperty("Products")]
-    public virtual Category? IdCategoryNavigation { get; set; }
+    public required virtual Category IdCategoryNavigation { get; set; }
 
     [ForeignKey("IdDiscount")]
     [InverseProperty("Products")]
@@ -61,7 +61,7 @@ public partial class Product
 
     [ForeignKey("IdProducer")]
     [InverseProperty("Products")]
-    public virtual Producer? IdProducerNavigation { get; set; }
+    public required virtual Producer IdProducerNavigation { get; set; }
 
     // Один-до-багатьох: товар має багато гарантій
     [InverseProperty("IdProductNavigation")]

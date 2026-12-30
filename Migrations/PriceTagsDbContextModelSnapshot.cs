@@ -16,7 +16,7 @@ partial class PriceTagsDbContextModelSnapshot : ModelSnapshot
     // If you encounter a merge conflict in the line below, it means you need to
     // discard one of the migration branches and recreate its migrations on top of
     // the other branch. See https://aka.ms/efcore-docs-migrations-conflicts for more info.
-    public override string LastMigrationId => "20261225214304_InitialCreate";
+    public override string LastMigrationId => "20261230140045_AlignRequiredRelationships";
 
     protected override void BuildModel(ModelBuilder modelBuilder)
     {
@@ -203,7 +203,7 @@ partial class PriceTagsDbContextModelSnapshot : ModelSnapshot
 
                 SqlServerPropertyBuilderExtensions.UseIdentityColumn(id);
 
-                b.Property<int?>("IdRegion")
+                b.Property<int>("IdRegion")
                     .HasColumnType("int")
                     .HasColumnName("id_region");
 
@@ -714,6 +714,7 @@ partial class PriceTagsDbContextModelSnapshot : ModelSnapshot
                     .WithMany("Cities")
                     .HasForeignKey("IdRegion")
                     .OnDelete(DeleteBehavior.Restrict)
+                    .IsRequired()
                     .HasConstraintName("FK_City_Region");
 
                 b.Navigation("IdRegionNavigation");

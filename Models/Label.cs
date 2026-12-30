@@ -25,6 +25,7 @@ public partial class Label
         ErrorMessage = "Невірний формат HEX-кольору!")]
     [Comment("Колір мітки у форматі #RRGGBB")]
     public string? ColorHex { get; set; }
+    // https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations.regularexpressionattribute
 
     // Багато-до-багатьох з товарами
     public virtual ICollection<Product> Products { get; set; } = [];

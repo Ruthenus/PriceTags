@@ -1,0 +1,1381 @@
+**********************************************************************
+** Visual Studio 2026 Developer PowerShell v18.13.2
+** Copyright (c) 2026 Microsoft Corporation
+**********************************************************************
+PS D:\IT STEP\2026-01-24\PriceTags> dotnet ef database drop --force
+Build started...
+Build succeeded.
+Dropping database 'PriceTagsDb' on server 'WOLF\MSSQLSERVER01'.
+Successfully dropped database 'PriceTagsDb'.
+PS D:\IT STEP\2026-01-24\PriceTags> dotnet ef database update
+Build started...
+Build succeeded.
+Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+Applying migration '20261225214304_InitialCreate'.
+Applying migration '20261230140045_AlignRequiredRelationships'.
+Done.
+PS D:\IT STEP\2026-01-24\PriceTags> dotnet run
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[id], [p].[id_category], [p].[id_discount], [p].[id_ordering], [p].[id_producer], [p].[price_EUR], [p].[product_type], [p].[quantity]
+      FROM [Product] AS [p]
+info: PriceTags.Repositories.ProductRepository[0]
+      GetAll Product: 0
+Посів каталогу електротехніки...
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.CountryRepository[0]
+      Add Country
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.RegionRepository[0]
+      Add Region
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.CityRepository[0]
+      Add City
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.AddressRepository[0]
+      Add Address
+info: PriceTags.Repositories.MarketRepository[0]
+      Add Market
+info: PriceTags.Repositories.MarketRepository[0]
+      Add Market
+info: PriceTags.Repositories.MarketRepository[0]
+      Add Market
+info: PriceTags.Repositories.MarketRepository[0]
+      Add Market
+info: PriceTags.Repositories.MarketRepository[0]
+      Add Market
+info: PriceTags.Repositories.MarketRepository[0]
+      Add Market
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.StandardRepository[0]
+      Add Standard
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CategoryRepository[0]
+      Add Category
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.CertificateRepository[0]
+      Add Certificate
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ProducerRepository[0]
+      Add Producer
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.SupplierRepository[0]
+      Add Supplier
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: PriceTags.Repositories.DiscountRepository[0]
+      Add Discount
+info: PriceTags.Repositories.DiscountRepository[0]
+      Add Discount
+info: PriceTags.Repositories.DiscountRepository[0]
+      Add Discount
+info: PriceTags.Repositories.DiscountRepository[0]
+      Add Discount
+info: PriceTags.Repositories.OrderingRepository[0]
+      Add Ordering
+info: PriceTags.Repositories.OrderingRepository[0]
+      Add Ordering
+info: PriceTags.Repositories.OrderingRepository[0]
+      Add Ordering
+info: PriceTags.Repositories.OrderingRepository[0]
+      Add Ordering
+info: PriceTags.Repositories.OrderingRepository[0]
+      Add Ordering
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+warn: Microsoft.EntityFrameworkCore.Database.Transaction[30004]
+      Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information and examples. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (35ms) [Parameters=[@p0='?' (Size = 50), @p1='?' (Size = 50), @p2='?' (Size = 50), @p3='?' (Size = 50), @p4='?' (Size = 50), @p5='?' (Size = 50), @p6='?' (Size = 50), @p7='?' (Size = 50), @p8='?' (Size = 50), @p9='?' (Size = 50), @p10='?' (Size = 100), @p11='?' (Size = 100), @p12='?' (DbType = Date), @p13='?' (Size = 100), @p14='?' (Size = 100), @p15='?' (DbType = Date), @p16='?' (Size = 100), @p17='?' (Size = 100), @p18='?' (DbType = Date), @p19='?' (Size = 100), @p20='?' (Size = 100), @p21='?' (DbType = Date), @p22='?' (Size = 100), @p23='?' (Size = 100), @p24='?' (DbType = Date), @p25='?' (Size = 100), @p26='?' (Size = 100), @p27='?' (DbType = Date), @p28='?' (Size = 100), @p29='?' (Size = 100), @p30='?' (DbType = Date), @p31='?' (Size = 100), @p32='?' (Size = 100), @p33='?' (DbType = Date), @p34='?' (Size = 50), @p35='?' (Size = 50), @p36='?' (Size = 50), @p37='?' (Size = 50), @p38='?' (Size = 50), @p39='?' (Size = 50), @p40='?' (Size = 50), @p41='?' (Size = 50), @p42='?' (Size = 50), @p43='?' (Size = 50), @p44='?' (DbType = Single), @p45='?' (Size = 50), @p46='?' (DbType = Single), @p47='?' (Size = 50), @p48='?' (DbType = Single), @p49='?' (Size = 50), @p50='?' (DbType = Single), @p51='?' (Size = 50), @p52='?' (Size = 7), @p53='?' (Size = 50), @p54='?' (Size = 7), @p55='?' (Size = 50), @p56='?' (Size = 7), @p57='?' (Size = 50), @p58='?' (Size = 7), @p59='?' (Size = 50), @p60='?' (Size = 7), @p61='?' (Size = 50), @p62='?' (Size = 7), @p63='?' (Size = 50), @p64='?' (Size = 7), @p65='?' (Size = 50), @p66='?' (Size = 7), @p67='?' (Size = 50), @p68='?' (Size = 200), @p69='?' (Size = 80), @p70='?' (Size = 200), @p71='?' (Size = 80)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      MERGE [Category] USING (
+      VALUES (@p0, 0),
+      (@p1, 1),
+      (@p2, 2),
+      (@p3, 3),
+      (@p4, 4),
+      (@p5, 5),
+      (@p6, 6),
+      (@p7, 7),
+      (@p8, 8),
+      (@p9, 9)) AS i ([name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([name])
+      VALUES (i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Certificate] USING (
+      VALUES (@p10, @p11, @p12, 0),
+      (@p13, @p14, @p15, 1),
+      (@p16, @p17, @p18, 2),
+      (@p19, @p20, @p21, 3),
+      (@p22, @p23, @p24, 4),
+      (@p25, @p26, @p27, 5),
+      (@p28, @p29, @p30, 6),
+      (@p31, @p32, @p33, 7)) AS i ([issued_by], [name], [valid_until], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([issued_by], [name], [valid_until])
+      VALUES (i.[issued_by], i.[name], i.[valid_until])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Country] USING (
+      VALUES (@p34, 0),
+      (@p35, 1),
+      (@p36, 2),
+      (@p37, 3),
+      (@p38, 4),
+      (@p39, 5),
+      (@p40, 6),
+      (@p41, 7),
+      (@p42, 8),
+      (@p43, 9)) AS i ([name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([name])
+      VALUES (i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Discount] USING (
+      VALUES (@p44, @p45, 0),
+      (@p46, @p47, 1),
+      (@p48, @p49, 2),
+      (@p50, @p51, 3)) AS i ([discount_percent], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([discount_percent], [name])
+      VALUES (i.[discount_percent], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Label] USING (
+      VALUES (@p52, @p53, 0),
+      (@p54, @p55, 1),
+      (@p56, @p57, 2),
+      (@p58, @p59, 3),
+      (@p60, @p61, 4),
+      (@p62, @p63, 5),
+      (@p64, @p65, 6),
+      (@p66, @p67, 7)) AS i ([color_hex], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([color_hex], [name])
+      VALUES (i.[color_hex], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Market] USING (
+      VALUES (@p68, @p69, 0),
+      (@p70, @p71, 1)) AS i ([description], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([description], [name])
+      VALUES (i.[description], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (25ms) [Parameters=[@p0='?' (Size = 200), @p1='?' (Size = 80), @p2='?' (Size = 200), @p3='?' (Size = 80), @p4='?' (Size = 200), @p5='?' (Size = 80), @p6='?' (Size = 200), @p7='?' (Size = 80), @p8='?' (DbType = Int16), @p9='?' (Size = 50), @p10='?' (Size = 20), @p11='?' (DbType = Currency), @p12='?' (DbType = Int16), @p13='?' (Size = 50), @p14='?' (Size = 20), @p15='?' (DbType = Currency), @p16='?' (DbType = Int16), @p17='?' (Size = 50), @p18='?' (Size = 20), @p19='?' (DbType = Currency), @p20='?' (DbType = Int16), @p21='?' (Size = 50), @p22='?' (Size = 20), @p23='?' (DbType = Currency), @p24='?' (DbType = Int16), @p25='?' (Size = 50), @p26='?' (Size = 20), @p27='?' (DbType = Currency), @p28='?' (Size = 50), @p29='?' (Size = 50), @p30='?' (Size = 50), @p31='?' (Size = 50), @p32='?' (Size = 50), @p33='?' (Size = 50), @p34='?' (Size = 50), @p35='?' (Size = 50), @p36='?' (Size = 50), @p37='?' (Size = 50), @p38='?' (Size = 50), @p39='?' (Size = 50), @p40='?' (Size = 50), @p41='?' (Size = 50), @p42='?' (Size = 50), @p43='?' (Size = 250), @p44='?' (Size = 80), @p45='?' (Size = 250), @p46='?' (Size = 80), @p47='?' (Size = 250), @p48='?' (Size = 80), @p49='?' (Size = 250), @p50='?' (Size = 80), @p51='?' (Size = 250), @p52='?' (Size = 80), @p53='?' (Size = 250), @p54='?' (Size = 80), @p55='?' (Size = 30), @p56='?' (Size = 150), @p57='?' (Size = 30), @p58='?' (Size = 150), @p59='?' (Size = 30), @p60='?' (Size = 150), @p61='?' (Size = 30), @p62='?' (Size = 150), @p63='?' (Size = 30), @p64='?' (Size = 150), @p65='?' (Size = 30), @p66='?' (Size = 150), @p67='?' (Size = 30), @p68='?' (Size = 150), @p69='?' (Size = 30), @p70='?' (Size = 150), @p71='?' (Size = 30), @p72='?' (Size = 150), @p73='?' (Size = 30), @p74='?' (Size = 150), @p75='?' (Size = 50), @p76='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      MERGE [Market] USING (
+      VALUES (@p0, @p1, 0),
+      (@p2, @p3, 1),
+      (@p4, @p5, 2),
+      (@p6, @p7, 3)) AS i ([description], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([description], [name])
+      VALUES (i.[description], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Ordering] USING (
+      VALUES (@p8, @p9, @p10, @p11, 0),
+      (@p12, @p13, @p14, @p15, 1),
+      (@p16, @p17, @p18, @p19, 2),
+      (@p20, @p21, @p22, @p23, 3),
+      (@p24, @p25, @p26, @p27, 4)) AS i ([min_order_quantity], [order_code], [packing_unit], [price_EUR], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([min_order_quantity], [order_code], [packing_unit], [price_EUR])
+      VALUES (i.[min_order_quantity], i.[order_code], i.[packing_unit], i.[price_EUR])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Producer] USING (
+      VALUES (@p28, 0),
+      (@p29, 1),
+      (@p30, 2),
+      (@p31, 3),
+      (@p32, 4),
+      (@p33, 5),
+      (@p34, 6),
+      (@p35, 7),
+      (@p36, 8),
+      (@p37, 9),
+      (@p38, 10),
+      (@p39, 11),
+      (@p40, 12),
+      (@p41, 13),
+      (@p42, 14)) AS i ([name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([name])
+      VALUES (i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Service] USING (
+      VALUES (@p43, @p44, 0),
+      (@p45, @p46, 1),
+      (@p47, @p48, 2),
+      (@p49, @p50, 3),
+      (@p51, @p52, 4),
+      (@p53, @p54, 5)) AS i ([description], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([description], [name])
+      VALUES (i.[description], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Standard] USING (
+      VALUES (@p55, @p56, 0),
+      (@p57, @p58, 1),
+      (@p59, @p60, 2),
+      (@p61, @p62, 3),
+      (@p63, @p64, 4),
+      (@p65, @p66, 5),
+      (@p67, @p68, 6),
+      (@p69, @p70, 7),
+      (@p71, @p72, 8),
+      (@p73, @p74, 9)) AS i ([code], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([code], [name])
+      VALUES (i.[code], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Supplier] USING (
+      VALUES (@p75, 0),
+      (@p76, 1)) AS i ([name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([name])
+      VALUES (i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 50), @p1='?' (Size = 50), @p2='?' (Size = 50), @p3='?' (Size = 50), @p4='?' (Size = 50), @p5='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      MERGE [Supplier] USING (
+      VALUES (@p0, 0),
+      (@p1, 1),
+      (@p2, 2),
+      (@p3, 3),
+      (@p4, 4),
+      (@p5, 5)) AS i ([name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([name])
+      VALUES (i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (24ms) [Parameters=[@p6='?' (DbType = Int32), @p7='?' (DbType = Int32), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Int32), @p14='?' (DbType = Int32), @p15='?' (DbType = Int32), @p16='?' (DbType = Int32), @p17='?' (DbType = Int32), @p18='?' (DbType = Int32), @p19='?' (DbType = Int32), @p20='?' (DbType = Int32), @p21='?' (DbType = Int32), @p22='?' (DbType = Int32), @p23='?' (DbType = Int32), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (DbType = Int32), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = Int32), @p30='?' (DbType = Int32), @p31='?' (DbType = Int32), @p32='?' (DbType = Int32), @p33='?' (DbType = Int32), @p34='?' (DbType = Int32), @p35='?' (DbType = Int32), @p36='?' (DbType = Int32), @p37='?' (DbType = Int32), @p38='?' (DbType = Int32), @p39='?' (DbType = Int32), @p40='?' (DbType = Int32), @p41='?' (DbType = Int32), @p42='?' (DbType = Int32), @p43='?' (DbType = Int32), @p44='?' (DbType = Int32), @p45='?' (DbType = Int32), @p46='?' (DbType = Int32), @p47='?' (DbType = Int32), @p48='?' (DbType = Int32), @p49='?' (DbType = Int32), @p50='?' (DbType = Int32), @p51='?' (DbType = Int32), @p52='?' (DbType = Int32), @p53='?' (DbType = Int32), @p54='?' (DbType = Int32), @p55='?' (DbType = Int32), @p56='?' (DbType = Int32), @p57='?' (DbType = Int32), @p58='?' (DbType = Int32), @p59='?' (DbType = Int32), @p60='?' (DbType = Int32), @p61='?' (DbType = Int32), @p62='?' (DbType = Int32), @p63='?' (DbType = Int32), @p64='?' (DbType = Int32), @p65='?' (DbType = Int32), @p66='?' (DbType = Int32), @p67='?' (DbType = Int32), @p68='?' (DbType = Int32), @p69='?' (DbType = Int32), @p70='?' (DbType = Int32), @p71='?' (DbType = Int32), @p72='?' (DbType = Int32), @p73='?' (DbType = Int32), @p74='?' (DbType = Int32), @p75='?' (DbType = Int32), @p76='?' (DbType = Int32), @p77='?' (DbType = Int32), @p78='?' (DbType = Int32), @p79='?' (DbType = Int32), @p80='?' (DbType = Int32), @p81='?' (DbType = Int32), @p82='?' (DbType = Int32), @p83='?' (DbType = Int32), @p84='?' (DbType = Int32), @p85='?' (DbType = Int32), @p86='?' (DbType = Int32), @p87='?' (DbType = Int32), @p88='?' (DbType = Int32), @p89='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [CategoryStandard] ([CategoriesId], [StandardsId])
+      VALUES (@p6, @p7),
+      (@p8, @p9),
+      (@p10, @p11),
+      (@p12, @p13),
+      (@p14, @p15),
+      (@p16, @p17),
+      (@p18, @p19),
+      (@p20, @p21),
+      (@p22, @p23),
+      (@p24, @p25),
+      (@p26, @p27),
+      (@p28, @p29),
+      (@p30, @p31),
+      (@p32, @p33);
+      INSERT INTO [CountryMarket] ([CountriesId], [MarketsId])
+      VALUES (@p34, @p35),
+      (@p36, @p37),
+      (@p38, @p39),
+      (@p40, @p41),
+      (@p42, @p43),
+      (@p44, @p45),
+      (@p46, @p47),
+      (@p48, @p49),
+      (@p50, @p51),
+      (@p52, @p53),
+      (@p54, @p55),
+      (@p56, @p57),
+      (@p58, @p59),
+      (@p60, @p61),
+      (@p62, @p63),
+      (@p64, @p65),
+      (@p66, @p67),
+      (@p68, @p69),
+      (@p70, @p71),
+      (@p72, @p73),
+      (@p74, @p75),
+      (@p76, @p77);
+      INSERT INTO [ProducerCertificate] ([CertificatesId], [ProducersId])
+      VALUES (@p78, @p79),
+      (@p80, @p81),
+      (@p82, @p83),
+      (@p84, @p85),
+      (@p86, @p87),
+      (@p88, @p89);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (29ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32), @p5='?' (DbType = Int32), @p6='?' (DbType = Int32), @p7='?' (DbType = Int32), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Int32), @p14='?' (DbType = Int32), @p15='?' (DbType = Int32), @p16='?' (DbType = Int32), @p17='?' (DbType = Int32), @p18='?' (DbType = Int32), @p19='?' (DbType = Int32), @p20='?' (DbType = Int32), @p21='?' (DbType = Int32), @p22='?' (DbType = Int32), @p23='?' (DbType = Int32), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (DbType = Int32), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = Int32), @p30='?' (DbType = Int32), @p31='?' (DbType = Int32), @p32='?' (DbType = Int32), @p33='?' (DbType = Int32), @p34='?' (DbType = Int32), @p35='?' (DbType = Int32), @p36='?' (DbType = Int32), @p37='?' (DbType = Int32), @p38='?' (DbType = Int32), @p39='?' (DbType = Int32), @p40='?' (DbType = Int32), @p41='?' (DbType = Int32), @p42='?' (DbType = Int32), @p43='?' (DbType = Int32), @p44='?' (DbType = Int32), @p45='?' (DbType = Int32), @p46='?' (DbType = Int32), @p47='?' (DbType = Int32), @p48='?' (DbType = Int32), @p49='?' (DbType = Int32), @p50='?' (DbType = Int32), @p51='?' (DbType = Int32), @p52='?' (DbType = Int32), @p53='?' (DbType = Int32), @p54='?' (DbType = Int32), @p55='?' (DbType = Int32), @p56='?' (DbType = Int32), @p57='?' (DbType = Int32), @p58='?' (DbType = Int32), @p59='?' (DbType = Int32), @p60='?' (DbType = Int32), @p61='?' (DbType = Int32), @p62='?' (DbType = Int32), @p63='?' (DbType = Int32), @p64='?' (DbType = Int32), @p65='?' (DbType = Int32), @p66='?' (DbType = Int32), @p67='?' (DbType = Int32), @p68='?' (DbType = Int32), @p69='?' (DbType = Int32), @p70='?' (DbType = Int32), @p71='?' (DbType = Int32), @p72='?' (DbType = Int32), @p73='?' (DbType = Int32), @p74='?' (DbType = Int32), @p75='?' (DbType = Int32), @p76='?' (DbType = Int32), @p77='?' (DbType = Int32), @p78='?' (DbType = Int32), @p79='?' (DbType = Int32), @p80='?' (DbType = Int32), @p81='?' (DbType = Int32), @p82='?' (DbType = Int32), @p83='?' (DbType = Int32), @p84='?' (DbType = Currency), @p85='?' (Size = 50), @p86='?' (DbType = Int32), @p87='?' (DbType = Int32), @p88='?' (DbType = Int32), @p89='?' (DbType = Int32), @p90='?' (DbType = Int32), @p91='?' (DbType = Currency), @p92='?' (Size = 50), @p93='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [ProducerCertificate] ([CertificatesId], [ProducersId])
+      VALUES (@p0, @p1),
+      (@p2, @p3),
+      (@p4, @p5),
+      (@p6, @p7),
+      (@p8, @p9),
+      (@p10, @p11),
+      (@p12, @p13),
+      (@p14, @p15),
+      (@p16, @p17),
+      (@p18, @p19),
+      (@p20, @p21),
+      (@p22, @p23),
+      (@p24, @p25),
+      (@p26, @p27),
+      (@p28, @p29),
+      (@p30, @p31),
+      (@p32, @p33),
+      (@p34, @p35),
+      (@p36, @p37),
+      (@p38, @p39),
+      (@p40, @p41),
+      (@p42, @p43),
+      (@p44, @p45),
+      (@p46, @p47),
+      (@p48, @p49),
+      (@p50, @p51),
+      (@p52, @p53),
+      (@p54, @p55),
+      (@p56, @p57),
+      (@p58, @p59),
+      (@p60, @p61),
+      (@p62, @p63),
+      (@p64, @p65),
+      (@p66, @p67),
+      (@p68, @p69),
+      (@p70, @p71),
+      (@p72, @p73),
+      (@p74, @p75),
+      (@p76, @p77),
+      (@p78, @p79);
+      MERGE [Product] USING (
+      VALUES (@p80, @p81, @p82, @p83, @p84, @p85, @p86, 0),
+      (@p87, @p88, @p89, @p90, @p91, @p92, @p93, 1)) AS i ([id_category], [id_discount], [id_ordering], [id_producer], [price_EUR], [product_type], [quantity], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_category], [id_discount], [id_ordering], [id_producer], [price_EUR], [product_type], [quantity])
+      VALUES (i.[id_category], i.[id_discount], i.[id_ordering], i.[id_producer], i.[price_EUR], i.[product_type], i.[quantity])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (44ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Currency), @p5='?' (Size = 50), @p6='?' (DbType = Int32), @p7='?' (DbType = Int32), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Currency), @p12='?' (Size = 50), @p13='?' (DbType = Int32), @p14='?' (DbType = Int32), @p15='?' (DbType = Int32), @p16='?' (DbType = Int32), @p17='?' (DbType = Int32), @p18='?' (DbType = Currency), @p19='?' (Size = 50), @p20='?' (DbType = Int32), @p21='?' (DbType = Int32), @p22='?' (DbType = Int32), @p23='?' (DbType = Int32), @p24='?' (DbType = Int32), @p25='?' (DbType = Currency), @p26='?' (Size = 50), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = Int32), @p30='?' (DbType = Int32), @p31='?' (DbType = Int32), @p32='?' (DbType = Currency), @p33='?' (Size = 50), @p34='?' (DbType = Int32), @p35='?' (DbType = Int32), @p36='?' (DbType = Int32), @p37='?' (DbType = Int32), @p38='?' (DbType = Int32), @p39='?' (DbType = Currency), @p40='?' (Size = 50), @p41='?' (DbType = Int32), @p42='?' (DbType = Int32), @p43='?' (DbType = Int32), @p44='?' (DbType = Int32), @p45='?' (DbType = Int32), @p46='?' (DbType = Currency), @p47='?' (Size = 50), @p48='?' (DbType = Int32), @p49='?' (DbType = Int32), @p50='?' (DbType = Int32), @p51='?' (DbType = Int32), @p52='?' (DbType = Int32), @p53='?' (DbType = Currency), @p54='?' (Size = 50), @p55='?' (DbType = Int32), @p56='?' (DbType = Int32), @p57='?' (DbType = Int32), @p58='?' (DbType = Int32), @p59='?' (DbType = Int32), @p60='?' (DbType = Currency), @p61='?' (Size = 50), @p62='?' (DbType = Int32), @p63='?' (DbType = Int32), @p64='?' (DbType = Int32), @p65='?' (DbType = Int32), @p66='?' (DbType = Int32), @p67='?' (DbType = Currency), @p68='?' (Size = 50), @p69='?' (DbType = Int32), @p70='?' (DbType = Int32), @p71='?' (DbType = Int32), @p72='?' (DbType = Int32), @p73='?' (DbType = Int32), @p74='?' (DbType = Currency), @p75='?' (Size = 50), @p76='?' (DbType = Int32), @p77='?' (DbType = Int32), @p78='?' (DbType = Int32), @p79='?' (DbType = Int32), @p80='?' (DbType = Int32), @p81='?' (DbType = Currency), @p82='?' (Size = 50), @p83='?' (DbType = Int32), @p84='?' (DbType = Int32), @p85='?' (DbType = Int32), @p86='?' (DbType = Int32), @p87='?' (DbType = Int32), @p88='?' (DbType = Currency), @p89='?' (Size = 50), @p90='?' (DbType = Int32), @p91='?' (DbType = Int32), @p92='?' (DbType = Int32), @p93='?' (DbType = Int32), @p94='?' (DbType = Int32), @p95='?' (DbType = Currency), @p96='?' (Size = 50), @p97='?' (DbType = Int32), @p98='?' (DbType = Int32), @p99='?' (DbType = Int32), @p100='?' (DbType = Int32), @p101='?' (DbType = Int32), @p102='?' (DbType = Currency), @p103='?' (Size = 50), @p104='?' (DbType = Int32), @p105='?' (DbType = Int32), @p106='?' (DbType = Int32), @p107='?' (DbType = Int32), @p108='?' (DbType = Int32), @p109='?' (DbType = Currency), @p110='?' (Size = 50), @p111='?' (DbType = Int32), @p112='?' (DbType = Int32), @p113='?' (DbType = Int32), @p114='?' (DbType = Int32), @p115='?' (DbType = Int32), @p116='?' (DbType = Currency), @p117='?' (Size = 50), @p118='?' (DbType = Int32), @p119='?' (DbType = Int32), @p120='?' (DbType = Int32), @p121='?' (DbType = Int32), @p122='?' (DbType = Int32), @p123='?' (DbType = Currency), @p124='?' (Size = 50), @p125='?' (DbType = Int32), @p126='?' (DbType = Int32), @p127='?' (DbType = Int32), @p128='?' (DbType = Int32), @p129='?' (DbType = Int32), @p130='?' (DbType = Currency), @p131='?' (Size = 50), @p132='?' (DbType = Int32), @p133='?' (DbType = Int32), @p134='?' (DbType = Int32), @p135='?' (DbType = Int32), @p136='?' (DbType = Int32), @p137='?' (DbType = Currency), @p138='?' (Size = 50), @p139='?' (DbType = Int32), @p140='?' (DbType = Int32), @p141='?' (DbType = Int32), @p142='?' (DbType = Int32), @p143='?' (DbType = Int32), @p144='?' (DbType = Currency), @p145='?' (Size = 50), @p146='?' (DbType = Int32), @p147='?' (DbType = Int32), @p148='?' (DbType = Int32), @p149='?' (DbType = Int32), @p150='?' (DbType = Int32), @p151='?' (DbType = Currency), @p152='?' (Size = 50), @p153='?' (DbType = Int32), @p154='?' (DbType = Int32), @p155='?' (DbType = Int32), @p156='?' (DbType = Int32), @p157='?' (DbType = Int32), @p158='?' (DbType = Currency), @p159='?' (Size = 50), @p160='?' (DbType = Int32), @p161='?' (DbType = Int32), @p162='?' (DbType = Int32), @p163='?' (DbType = Int32), @p164='?' (DbType = Int32), @p165='?' (DbType = Currency), @p166='?' (Size = 50), @p167='?' (DbType = Int32), @p168='?' (DbType = Int32), @p169='?' (DbType = Int32), @p170='?' (DbType = Int32), @p171='?' (DbType = Int32), @p172='?' (DbType = Currency), @p173='?' (Size = 50), @p174='?' (DbType = Int32), @p175='?' (DbType = Int32), @p176='?' (DbType = Int32), @p177='?' (DbType = Int32), @p178='?' (DbType = Int32), @p179='?' (DbType = Currency), @p180='?' (Size = 50), @p181='?' (DbType = Int32), @p182='?' (DbType = Int32), @p183='?' (DbType = Int32), @p184='?' (DbType = Int32), @p185='?' (DbType = Int32), @p186='?' (DbType = Currency), @p187='?' (Size = 50), @p188='?' (DbType = Int32), @p189='?' (DbType = Int32), @p190='?' (DbType = Int32), @p191='?' (DbType = Int32), @p192='?' (DbType = Int32), @p193='?' (DbType = Currency), @p194='?' (Size = 50), @p195='?' (DbType = Int32), @p196='?' (DbType = Int32), @p197='?' (DbType = Int32), @p198='?' (DbType = Int32), @p199='?' (DbType = Int32), @p200='?' (DbType = Currency), @p201='?' (Size = 50), @p202='?' (DbType = Int32), @p203='?' (DbType = Int32), @p204='?' (Size = 50), @p205='?' (DbType = Int32), @p206='?' (Size = 50), @p207='?' (DbType = Int32), @p208='?' (Size = 50), @p209='?' (DbType = Int32), @p210='?' (Size = 50), @p211='?' (DbType = Int32), @p212='?' (Size = 50), @p213='?' (DbType = Int32), @p214='?' (Size = 50), @p215='?' (DbType = Int32), @p216='?' (Size = 50), @p217='?' (DbType = Int32), @p218='?' (Size = 50), @p219='?' (DbType = Int32), @p220='?' (Size = 50), @p221='?' (DbType = Int32), @p222='?' (Size = 50), @p223='?' (DbType = Int32), @p224='?' (Size = 50), @p225='?' (DbType = Int32), @p226='?' (Size = 50), @p227='?' (DbType = Int32), @p228='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      MERGE [Product] USING (
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, 0),
+      (@p7, @p8, @p9, @p10, @p11, @p12, @p13, 1),
+      (@p14, @p15, @p16, @p17, @p18, @p19, @p20, 2),
+      (@p21, @p22, @p23, @p24, @p25, @p26, @p27, 3),
+      (@p28, @p29, @p30, @p31, @p32, @p33, @p34, 4),
+      (@p35, @p36, @p37, @p38, @p39, @p40, @p41, 5),
+      (@p42, @p43, @p44, @p45, @p46, @p47, @p48, 6),
+      (@p49, @p50, @p51, @p52, @p53, @p54, @p55, 7),
+      (@p56, @p57, @p58, @p59, @p60, @p61, @p62, 8),
+      (@p63, @p64, @p65, @p66, @p67, @p68, @p69, 9),
+      (@p70, @p71, @p72, @p73, @p74, @p75, @p76, 10),
+      (@p77, @p78, @p79, @p80, @p81, @p82, @p83, 11),
+      (@p84, @p85, @p86, @p87, @p88, @p89, @p90, 12),
+      (@p91, @p92, @p93, @p94, @p95, @p96, @p97, 13),
+      (@p98, @p99, @p100, @p101, @p102, @p103, @p104, 14),
+      (@p105, @p106, @p107, @p108, @p109, @p110, @p111, 15),
+      (@p112, @p113, @p114, @p115, @p116, @p117, @p118, 16),
+      (@p119, @p120, @p121, @p122, @p123, @p124, @p125, 17),
+      (@p126, @p127, @p128, @p129, @p130, @p131, @p132, 18),
+      (@p133, @p134, @p135, @p136, @p137, @p138, @p139, 19),
+      (@p140, @p141, @p142, @p143, @p144, @p145, @p146, 20),
+      (@p147, @p148, @p149, @p150, @p151, @p152, @p153, 21),
+      (@p154, @p155, @p156, @p157, @p158, @p159, @p160, 22),
+      (@p161, @p162, @p163, @p164, @p165, @p166, @p167, 23),
+      (@p168, @p169, @p170, @p171, @p172, @p173, @p174, 24),
+      (@p175, @p176, @p177, @p178, @p179, @p180, @p181, 25),
+      (@p182, @p183, @p184, @p185, @p186, @p187, @p188, 26),
+      (@p189, @p190, @p191, @p192, @p193, @p194, @p195, 27),
+      (@p196, @p197, @p198, @p199, @p200, @p201, @p202, 28)) AS i ([id_category], [id_discount], [id_ordering], [id_producer], [price_EUR], [product_type], [quantity], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_category], [id_discount], [id_ordering], [id_producer], [price_EUR], [product_type], [quantity])
+      VALUES (i.[id_category], i.[id_discount], i.[id_ordering], i.[id_producer], i.[price_EUR], i.[product_type], i.[quantity])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Region] USING (
+      VALUES (@p203, @p204, 0),
+      (@p205, @p206, 1),
+      (@p207, @p208, 2),
+      (@p209, @p210, 3),
+      (@p211, @p212, 4),
+      (@p213, @p214, 5),
+      (@p215, @p216, 6),
+      (@p217, @p218, 7),
+      (@p219, @p220, 8),
+      (@p221, @p222, 9),
+      (@p223, @p224, 10),
+      (@p225, @p226, 11),
+      (@p227, @p228, 12)) AS i ([id_country], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_country], [name])
+      VALUES (i.[id_country], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (Size = 50), @p2='?' (DbType = Int32), @p3='?' (Size = 50), @p4='?' (DbType = Int32), @p5='?' (DbType = Int32), @p6='?' (DbType = Int32), @p7='?' (DbType = Int32), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Int32), @p14='?' (DbType = Int32), @p15='?' (DbType = Int32), @p16='?' (DbType = Int32), @p17='?' (DbType = Int32), @p18='?' (DbType = Int32), @p19='?' (DbType = Int32), @p20='?' (DbType = Int32), @p21='?' (DbType = Int32), @p22='?' (DbType = Int32), @p23='?' (DbType = Int32), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (DbType = Int32), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = Int32), @p30='?' (DbType = Int32), @p31='?' (DbType = Int32), @p32='?' (DbType = Int32), @p33='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      MERGE [Region] USING (
+      VALUES (@p0, @p1, 0),
+      (@p2, @p3, 1)) AS i ([id_country], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_country], [name])
+      VALUES (i.[id_country], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      INSERT INTO [SupplierService] ([ServicesId], [SuppliersId])
+      VALUES (@p4, @p5),
+      (@p6, @p7),
+      (@p8, @p9),
+      (@p10, @p11),
+      (@p12, @p13),
+      (@p14, @p15),
+      (@p16, @p17),
+      (@p18, @p19),
+      (@p20, @p21),
+      (@p22, @p23),
+      (@p24, @p25),
+      (@p26, @p27),
+      (@p28, @p29),
+      (@p30, @p31),
+      (@p32, @p33);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (38ms) [Parameters=[@p34='?' (DbType = Int32), @p35='?' (Size = 50), @p36='?' (DbType = Int32), @p37='?' (Size = 50), @p38='?' (DbType = Int32), @p39='?' (Size = 50), @p40='?' (DbType = Int32), @p41='?' (Size = 50), @p42='?' (DbType = Int32), @p43='?' (Size = 50), @p44='?' (DbType = Int32), @p45='?' (Size = 50), @p46='?' (DbType = Int32), @p47='?' (Size = 50), @p48='?' (DbType = Int32), @p49='?' (Size = 50), @p50='?' (DbType = Int32), @p51='?' (Size = 50), @p52='?' (DbType = Int32), @p53='?' (Size = 50), @p54='?' (DbType = Int32), @p55='?' (Size = 50), @p56='?' (DbType = Int32), @p57='?' (Size = 50), @p58='?' (DbType = Int32), @p59='?' (Size = 50), @p60='?' (DbType = Int32), @p61='?' (Size = 50), @p62='?' (DbType = Int32), @p63='?' (Size = 50), @p64='?' (DbType = Int32), @p65='?' (Size = 50), @p66='?' (DbType = Date), @p67='?' (DbType = Int32), @p68='?' (DbType = Int32), @p69='?' (DbType = Currency), @p70='?' (DbType = Int32), @p71='?' (DbType = Date), @p72='?' (DbType = Int32), @p73='?' (DbType = Int32), @p74='?' (DbType = Currency), @p75='?' (DbType = Int32), @p76='?' (DbType = Date), @p77='?' (DbType = Int32), @p78='?' (DbType = Int32), @p79='?' (DbType = Currency), @p80='?' (DbType = Int32), @p81='?' (DbType = Date), @p82='?' (DbType = Int32), @p83='?' (DbType = Int32), @p84='?' (DbType = Currency), @p85='?' (DbType = Int32), @p86='?' (DbType = Date), @p87='?' (DbType = Int32), @p88='?' (DbType = Int32), @p89='?' (DbType = Currency), @p90='?' (DbType = Int32), @p91='?' (DbType = Date), @p92='?' (DbType = Int32), @p93='?' (DbType = Int32), @p94='?' (DbType = Currency), @p95='?' (DbType = Int32), @p96='?' (DbType = Date), @p97='?' (DbType = Int32), @p98='?' (DbType = Int32), @p99='?' (DbType = Currency), @p100='?' (DbType = Int32), @p101='?' (DbType = Date), @p102='?' (DbType = Int32), @p103='?' (DbType = Int32), @p104='?' (DbType = Currency), @p105='?' (DbType = Int32), @p106='?' (DbType = Date), @p107='?' (DbType = Int32), @p108='?' (DbType = Int32), @p109='?' (DbType = Currency), @p110='?' (DbType = Int32), @p111='?' (DbType = Date), @p112='?' (DbType = Int32), @p113='?' (DbType = Int32), @p114='?' (DbType = Currency), @p115='?' (DbType = Int32), @p116='?' (DbType = Date), @p117='?' (DbType = Int32), @p118='?' (DbType = Int32), @p119='?' (DbType = Currency), @p120='?' (DbType = Int32), @p121='?' (DbType = Date), @p122='?' (DbType = Int32), @p123='?' (DbType = Int32), @p124='?' (DbType = Currency), @p125='?' (DbType = Int32), @p126='?' (DbType = Date), @p127='?' (DbType = Int32), @p128='?' (DbType = Int32), @p129='?' (DbType = Currency), @p130='?' (DbType = Int32), @p131='?' (DbType = Date), @p132='?' (DbType = Int32), @p133='?' (DbType = Int32), @p134='?' (DbType = Currency), @p135='?' (DbType = Int32), @p136='?' (DbType = Date), @p137='?' (DbType = Int32), @p138='?' (DbType = Int32), @p139='?' (DbType = Currency), @p140='?' (DbType = Int32), @p141='?' (DbType = Int32), @p142='?' (DbType = Int32), @p143='?' (DbType = Int32), @p144='?' (DbType = Int32), @p145='?' (DbType = Int32), @p146='?' (DbType = Int32), @p147='?' (DbType = Int32), @p148='?' (DbType = Int32), @p149='?' (DbType = Int32), @p150='?' (DbType = Int32), @p151='?' (DbType = Int32), @p152='?' (DbType = Int32), @p153='?' (DbType = Int32), @p154='?' (DbType = Int32), @p155='?' (DbType = Int32), @p156='?' (DbType = Int32), @p157='?' (DbType = Int32), @p158='?' (DbType = Int32), @p159='?' (DbType = Int32), @p160='?' (DbType = Int32), @p161='?' (DbType = Int32), @p162='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      MERGE [City] USING (
+      VALUES (@p34, @p35, 0),
+      (@p36, @p37, 1),
+      (@p38, @p39, 2),
+      (@p40, @p41, 3),
+      (@p42, @p43, 4),
+      (@p44, @p45, 5),
+      (@p46, @p47, 6),
+      (@p48, @p49, 7),
+      (@p50, @p51, 8),
+      (@p52, @p53, 9),
+      (@p54, @p55, 10),
+      (@p56, @p57, 11),
+      (@p58, @p59, 12),
+      (@p60, @p61, 13),
+      (@p62, @p63, 14),
+      (@p64, @p65, 15)) AS i ([id_region], [name], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_region], [name])
+      VALUES (i.[id_region], i.[name])
+      OUTPUT INSERTED.[id], i._Position;
+      MERGE [Delivery] USING (
+      VALUES (@p66, @p67, @p68, @p69, @p70, 0),
+      (@p71, @p72, @p73, @p74, @p75, 1),
+      (@p76, @p77, @p78, @p79, @p80, 2),
+      (@p81, @p82, @p83, @p84, @p85, 3),
+      (@p86, @p87, @p88, @p89, @p90, 4),
+      (@p91, @p92, @p93, @p94, @p95, 5),
+      (@p96, @p97, @p98, @p99, @p100, 6),
+      (@p101, @p102, @p103, @p104, @p105, 7),
+      (@p106, @p107, @p108, @p109, @p110, 8),
+      (@p111, @p112, @p113, @p114, @p115, 9),
+      (@p116, @p117, @p118, @p119, @p120, 10),
+      (@p121, @p122, @p123, @p124, @p125, 11),
+      (@p126, @p127, @p128, @p129, @p130, 12),
+      (@p131, @p132, @p133, @p134, @p135, 13),
+      (@p136, @p137, @p138, @p139, @p140, 14)) AS i ([date_of_delivery], [id_product], [id_supplier], [price_EUR], [quantity], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([date_of_delivery], [id_product], [id_supplier], [price_EUR], [quantity])
+      VALUES (i.[date_of_delivery], i.[id_product], i.[id_supplier], i.[price_EUR], i.[quantity])
+      OUTPUT INSERTED.[id], i._Position;
+      INSERT INTO [ProductLabel] ([LabelsId], [ProductsId])
+      VALUES (@p141, @p142),
+      (@p143, @p144),
+      (@p145, @p146),
+      (@p147, @p148),
+      (@p149, @p150),
+      (@p151, @p152),
+      (@p153, @p154),
+      (@p155, @p156),
+      (@p157, @p158),
+      (@p159, @p160),
+      (@p161, @p162);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (19ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Int32), @p5='?' (DbType = Int32), @p6='?' (DbType = Int32), @p7='?' (DbType = Int32), @p8='?' (DbType = Int32), @p9='?' (DbType = Int32), @p10='?' (DbType = Int32), @p11='?' (DbType = Int32), @p12='?' (DbType = Int32), @p13='?' (DbType = Int32), @p14='?' (DbType = Int32), @p15='?' (DbType = Int32), @p16='?' (DbType = Int32), @p17='?' (DbType = Int32), @p18='?' (DbType = Int32), @p19='?' (DbType = Int32), @p20='?' (DbType = Int32), @p21='?' (DbType = Int32), @p22='?' (DbType = Int32), @p23='?' (DbType = Int32), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (DbType = Int32), @p27='?' (DbType = Int32), @p28='?' (DbType = Int32), @p29='?' (DbType = Int32), @p30='?' (DbType = Int32), @p31='?' (DbType = Int32), @p32='?' (DbType = Int32), @p33='?' (DbType = Int32), @p34='?' (DbType = Int32), @p35='?' (DbType = Int32), @p36='?' (DbType = Int32), @p37='?' (DbType = Int32), @p38='?' (DbType = Int32), @p39='?' (DbType = Int32), @p40='?' (DbType = Int32), @p41='?' (DbType = Int32), @p42='?' (DbType = Int32), @p43='?' (DbType = Int32), @p44='?' (DbType = Int32), @p45='?' (DbType = Int32), @p46='?' (DbType = Int32), @p47='?' (DbType = Int32), @p48='?' (DbType = Int32), @p49='?' (DbType = Int32), @p50='?' (DbType = Int32), @p51='?' (DbType = Int32), @p52='?' (DbType = Int32), @p53='?' (DbType = Int32), @p54='?' (DbType = Int32), @p55='?' (DbType = Int32), @p56='?' (DbType = Int32), @p57='?' (DbType = Int32), @p58='?' (DbType = Int32), @p59='?' (DbType = Int32), @p60='?' (DbType = Int32), @p61='?' (DbType = Int32), @p62='?' (DbType = Int32), @p63='?' (DbType = Int32), @p64='?' (DbType = Int32), @p65='?' (DbType = Int32), @p66='?' (DbType = Int32), @p67='?' (DbType = Int32), @p68='?' (DbType = Int32), @p69='?' (DbType = Int32), @p70='?' (DbType = Int32), @p71='?' (DbType = Int32), @p72='?' (DbType = Int32), @p73='?' (DbType = Int32), @p74='?' (DbType = Int32), @p75='?' (DbType = Currency), @p76='?' (DbType = Int32), @p77='?' (DbType = Date), @p78='?' (DbType = Int32), @p79='?' (DbType = Currency), @p80='?' (DbType = Int32), @p81='?' (DbType = Date), @p82='?' (DbType = Int32), @p83='?' (DbType = Currency), @p84='?' (DbType = Int32), @p85='?' (DbType = Date), @p86='?' (DbType = Int32), @p87='?' (DbType = Currency), @p88='?' (DbType = Int32), @p89='?' (DbType = Date), @p90='?' (DbType = Int32), @p91='?' (DbType = Currency), @p92='?' (DbType = Int32), @p93='?' (DbType = Date)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [ProductLabel] ([LabelsId], [ProductsId])
+      VALUES (@p0, @p1),
+      (@p2, @p3),
+      (@p4, @p5),
+      (@p6, @p7),
+      (@p8, @p9),
+      (@p10, @p11),
+      (@p12, @p13),
+      (@p14, @p15),
+      (@p16, @p17),
+      (@p18, @p19),
+      (@p20, @p21),
+      (@p22, @p23),
+      (@p24, @p25),
+      (@p26, @p27),
+      (@p28, @p29),
+      (@p30, @p31),
+      (@p32, @p33),
+      (@p34, @p35),
+      (@p36, @p37),
+      (@p38, @p39),
+      (@p40, @p41),
+      (@p42, @p43),
+      (@p44, @p45),
+      (@p46, @p47),
+      (@p48, @p49),
+      (@p50, @p51),
+      (@p52, @p53),
+      (@p54, @p55),
+      (@p56, @p57),
+      (@p58, @p59),
+      (@p60, @p61),
+      (@p62, @p63),
+      (@p64, @p65),
+      (@p66, @p67),
+      (@p68, @p69),
+      (@p70, @p71),
+      (@p72, @p73);
+      MERGE [Warranty] USING (
+      VALUES (@p74, @p75, @p76, @p77, 0),
+      (@p78, @p79, @p80, @p81, 1),
+      (@p82, @p83, @p84, @p85, 2),
+      (@p86, @p87, @p88, @p89, 3),
+      (@p90, @p91, @p92, @p93, 4)) AS i ([id_product], [price_EUR], [quantity], [warranty_end_date], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_product], [price_EUR], [quantity], [warranty_end_date])
+      VALUES (i.[id_product], i.[price_EUR], i.[quantity], i.[warranty_end_date])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Currency), @p2='?' (DbType = Int32), @p3='?' (DbType = Date), @p4='?' (DbType = Int32), @p5='?' (DbType = Currency), @p6='?' (DbType = Int32), @p7='?' (DbType = Date), @p8='?' (DbType = Int32), @p9='?' (DbType = Currency), @p10='?' (DbType = Int32), @p11='?' (DbType = Date), @p12='?' (DbType = Int32), @p13='?' (DbType = Currency), @p14='?' (DbType = Int32), @p15='?' (DbType = Date), @p16='?' (DbType = Int32), @p17='?' (DbType = Currency), @p18='?' (DbType = Int32), @p19='?' (DbType = Date), @p20='?' (DbType = Int32), @p21='?' (DbType = Currency), @p22='?' (DbType = Int32), @p23='?' (DbType = Date), @p24='?' (DbType = Int32), @p25='?' (DbType = Currency), @p26='?' (DbType = Int32), @p27='?' (DbType = Date)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      MERGE [Warranty] USING (
+      VALUES (@p0, @p1, @p2, @p3, 0),
+      (@p4, @p5, @p6, @p7, 1),
+      (@p8, @p9, @p10, @p11, 2),
+      (@p12, @p13, @p14, @p15, 3),
+      (@p16, @p17, @p18, @p19, 4),
+      (@p20, @p21, @p22, @p23, 5),
+      (@p24, @p25, @p26, @p27, 6)) AS i ([id_product], [price_EUR], [quantity], [warranty_end_date], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_product], [price_EUR], [quantity], [warranty_end_date])
+      VALUES (i.[id_product], i.[price_EUR], i.[quantity], i.[warranty_end_date])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@p28='?' (DbType = Int32), @p29='?' (Size = 50), @p30='?' (DbType = Int32), @p31='?' (Size = 50), @p32='?' (DbType = Int32), @p33='?' (Size = 50), @p34='?' (DbType = Int32), @p35='?' (Size = 50), @p36='?' (DbType = Int32), @p37='?' (Size = 50), @p38='?' (DbType = Int32), @p39='?' (Size = 50), @p40='?' (DbType = Int32), @p41='?' (Size = 50), @p42='?' (DbType = Int32), @p43='?' (Size = 50), @p44='?' (DbType = Int32), @p45='?' (Size = 50), @p46='?' (DbType = Int32), @p47='?' (Size = 50), @p48='?' (DbType = Int32), @p49='?' (Size = 50), @p50='?' (DbType = Int32), @p51='?' (Size = 50), @p52='?' (DbType = Int32), @p53='?' (Size = 50), @p54='?' (DbType = Int32), @p55='?' (Size = 50), @p56='?' (DbType = Int32), @p57='?' (Size = 50), @p58='?' (DbType = Int32), @p59='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      MERGE [Address] USING (
+      VALUES (@p28, @p29, 0),
+      (@p30, @p31, 1),
+      (@p32, @p33, 2),
+      (@p34, @p35, 3),
+      (@p36, @p37, 4),
+      (@p38, @p39, 5),
+      (@p40, @p41, 6),
+      (@p42, @p43, 7),
+      (@p44, @p45, 8),
+      (@p46, @p47, 9),
+      (@p48, @p49, 10),
+      (@p50, @p51, 11),
+      (@p52, @p53, 12),
+      (@p54, @p55, 13),
+      (@p56, @p57, 14),
+      (@p58, @p59, 15)) AS i ([id_city], [street], _Position) ON 1=0
+      WHEN NOT MATCHED THEN
+      INSERT ([id_city], [street])
+      VALUES (i.[id_city], i.[street])
+      OUTPUT INSERTED.[id], i._Position;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[@p60='?' (DbType = Int32), @p61='?' (DbType = Int32), @p62='?' (DbType = Int32), @p63='?' (DbType = Int32), @p64='?' (DbType = Int32), @p65='?' (DbType = Int32), @p66='?' (DbType = Int32), @p67='?' (DbType = Int32), @p68='?' (DbType = Int32), @p69='?' (DbType = Int32), @p70='?' (DbType = Int32), @p71='?' (DbType = Int32), @p72='?' (DbType = Int32), @p73='?' (DbType = Int32), @p74='?' (DbType = Int32), @p75='?' (DbType = Int32), @p76='?' (DbType = Int32), @p77='?' (DbType = Int32), @p78='?' (DbType = Int32), @p79='?' (DbType = Int32), @p80='?' (DbType = Int32), @p81='?' (DbType = Int32), @p82='?' (DbType = Int32), @p83='?' (DbType = Int32), @p84='?' (DbType = Int32), @p85='?' (DbType = Int32), @p86='?' (DbType = Int32), @p87='?' (DbType = Int32), @p88='?' (DbType = Int32), @p89='?' (DbType = Int32), @p90='?' (DbType = Int32), @p91='?' (DbType = Int32), @p92='?' (DbType = Int32), @p93='?' (DbType = Int32), @p94='?' (DbType = Int32), @p95='?' (DbType = Int32), @p96='?' (DbType = Int32), @p97='?' (DbType = Int32), @p98='?' (DbType = Int32), @p99='?' (DbType = Int32), @p100='?' (DbType = Int32), @p101='?' (DbType = Int32), @p102='?' (DbType = Int32), @p103='?' (DbType = Int32), @p104='?' (DbType = Int32), @p105='?' (DbType = Int32), @p106='?' (DbType = Int32), @p107='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [ProducerAddress] ([AddressesId], [ProducersId])
+      VALUES (@p60, @p61),
+      (@p62, @p63),
+      (@p64, @p65),
+      (@p66, @p67),
+      (@p68, @p69),
+      (@p70, @p71),
+      (@p72, @p73),
+      (@p74, @p75),
+      (@p76, @p77),
+      (@p78, @p79),
+      (@p80, @p81),
+      (@p82, @p83),
+      (@p84, @p85),
+      (@p86, @p87),
+      (@p88, @p89),
+      (@p90, @p91);
+      INSERT INTO [SupplierAddress] ([AddressesId], [SuppliersId])
+      VALUES (@p92, @p93),
+      (@p94, @p95),
+      (@p96, @p97),
+      (@p98, @p99),
+      (@p100, @p101),
+      (@p102, @p103),
+      (@p104, @p105),
+      (@p106, @p107);
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 364 записів
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      Транзакцію зафіксовано
+Посів завершено.
+
+Записів у таблицях:
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[id], [c].[name]
+      FROM [Country] AS [c]
+info: PriceTags.Repositories.CountryRepository[0]
+      GetAll Country: 10
+  Country     10
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[id], [r].[id_country], [r].[name]
+      FROM [Region] AS [r]
+info: PriceTags.Repositories.RegionRepository[0]
+      GetAll Region: 15
+  Region      15
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[id], [c].[id_region], [c].[name]
+      FROM [City] AS [c]
+  City        16
+info: PriceTags.Repositories.CityRepository[0]
+      GetAll City: 16
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[id], [a].[id_city], [a].[street]
+      FROM [Address] AS [a]
+info: PriceTags.Repositories.AddressRepository[0]
+      GetAll Address: 16
+  Address     16
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[id], [m].[description], [m].[name]
+      FROM [Market] AS [m]
+info: PriceTags.Repositories.MarketRepository[0]
+      GetAll Market: 6
+  Market      6
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[id], [s].[code], [s].[name]
+      FROM [Standard] AS [s]
+info: PriceTags.Repositories.StandardRepository[0]
+      GetAll Standard: 10
+  Standard    10
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[id], [c].[name]
+      FROM [Category] AS [c]
+  Category    10
+info: PriceTags.Repositories.CategoryRepository[0]
+      GetAll Category: 10
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[id], [c].[issued_by], [c].[name], [c].[valid_until]
+      FROM [Certificate] AS [c]
+  Certificate 8
+info: PriceTags.Repositories.CertificateRepository[0]
+      GetAll Certificate: 8
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[id], [p].[name]
+      FROM [Producer] AS [p]
+info: PriceTags.Repositories.ProducerRepository[0]
+      GetAll Producer: 15
+  Producer    15
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[id], [s].[name]
+      FROM [Supplier] AS [s]
+info: PriceTags.Repositories.SupplierRepository[0]
+      GetAll Supplier: 8
+  Supplier    8
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (12ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[id], [s].[description], [s].[name]
+      FROM [Service] AS [s]
+info: PriceTags.Repositories.ServiceRepository[0]
+      GetAll Service: 6
+  Service     6
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [l].[id], [l].[color_hex], [l].[name]
+      FROM [Label] AS [l]
+  Label       8
+info: PriceTags.Repositories.LabelRepository[0]
+      GetAll Label: 8
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [d].[id], [d].[discount_percent], [d].[name]
+      FROM [Discount] AS [d]
+  Discount    4
+info: PriceTags.Repositories.DiscountRepository[0]
+      GetAll Discount: 4
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [o].[id], [o].[min_order_quantity], [o].[order_code], [o].[packing_unit], [o].[price_EUR]
+      FROM [Ordering] AS [o]
+info: PriceTags.Repositories.OrderingRepository[0]
+      GetAll Ordering: 5
+  Ordering    5
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[id], [p].[id_category], [p].[id_discount], [p].[id_ordering], [p].[id_producer], [p].[price_EUR], [p].[product_type], [p].[quantity]
+      FROM [Product] AS [p]
+info: PriceTags.Repositories.ProductRepository[0]
+      GetAll Product: 31
+  Product     31
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [d].[id], [d].[date_of_delivery], [d].[id_product], [d].[id_supplier], [d].[price_EUR], [d].[quantity]
+      FROM [Delivery] AS [d]
+info: PriceTags.Repositories.DeliveryRepository[0]
+      GetAll Delivery: 15
+  Delivery    15
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [w].[id], [w].[id_product], [w].[price_EUR], [w].[quantity], [w].[warranty_end_date]
+      FROM [Warranty] AS [w]
+info: PriceTags.Repositories.WarrantyRepository[0]
+      GetAll Warranty: 12
+  Warranty    12
+
+--- CRUD через репозиторії та Unit of Work ---
+
+Label: Add, GetAll, GetById, Update, Delete
+info: PriceTags.Repositories.LabelRepository[0]
+      Add Label
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 7), @p1='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Label] ([color_hex], [name])
+      OUTPUT INSERTED.[id]
+      VALUES (@p0, @p1);
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [l].[id], [l].[color_hex], [l].[name]
+      FROM [Label] AS [l]
+info: PriceTags.Repositories.LabelRepository[0]
+      GetAll Label: 9
+info: PriceTags.Repositories.LabelRepository[0]
+      GetById Label 9: True
+  після Add: id=9, у таблиці 9, прочитано «Демо-мітка»
+info: PriceTags.Repositories.LabelRepository[0]
+      Update Label
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 7), @p1='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Label] SET [color_hex] = @p0, [name] = @p1
+      OUTPUT 1
+      WHERE [id] = @p2;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: PriceTags.Repositories.LabelRepository[0]
+      GetById Label 9: True
+  після Update: колір #003366
+info: PriceTags.Repositories.LabelRepository[0]
+      Delete Label 9
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      DELETE FROM [Label]
+      OUTPUT 1
+      WHERE [id] = @p0;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [l].[id], [l].[color_hex], [l].[name]
+      FROM [Label] AS [l]
+      WHERE [l].[id] = @p
+info: PriceTags.Repositories.LabelRepository[0]
+      GetById Label 9: False
+  після Delete: запису немає
+
+Discount: Add, GetAll, GetById, Update, Delete
+info: PriceTags.Repositories.DiscountRepository[0]
+      Add Discount
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Single), @p1='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Discount] ([discount_percent], [name])
+      OUTPUT INSERTED.[id]
+      VALUES (@p0, @p1);
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [d].[id], [d].[discount_percent], [d].[name]
+      FROM [Discount] AS [d]
+info: PriceTags.Repositories.DiscountRepository[0]
+      GetAll Discount: 5
+info: PriceTags.Repositories.DiscountRepository[0]
+      GetById Discount 5: True
+  після Add: id=5, у таблиці 5, 3%
+info: PriceTags.Repositories.DiscountRepository[0]
+      Update Discount
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (DbType = Single), @p1='?' (Size = 50)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Discount] SET [discount_percent] = @p0, [name] = @p1
+      OUTPUT 1
+      WHERE [id] = @p2;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+  після Update: 4%
+info: PriceTags.Repositories.DiscountRepository[0]
+      GetById Discount 5: True
+info: PriceTags.Repositories.DiscountRepository[0]
+      Delete Discount 5
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      DELETE FROM [Discount]
+      OUTPUT 1
+      WHERE [id] = @p0;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[id], [d].[discount_percent], [d].[name]
+      FROM [Discount] AS [d]
+      WHERE [d].[id] = @p
+info: PriceTags.Repositories.DiscountRepository[0]
+      GetById Discount 5: False
+  після Delete: запису немає
+
+Service: Add, GetAll, GetById, Update, Delete
+info: PriceTags.Repositories.ServiceRepository[0]
+      Add Service
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (Size = 250), @p1='?' (Size = 80)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Service] ([description], [name])
+      OUTPUT INSERTED.[id]
+      VALUES (@p0, @p1);
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[id], [s].[description], [s].[name]
+      FROM [Service] AS [s]
+info: PriceTags.Repositories.ServiceRepository[0]
+      GetAll Service: 7
+info: PriceTags.Repositories.ServiceRepository[0]
+      GetById Service 7: True
+  після Add: id=7, у таблиці 7, «Демо-сервіс»
+info: PriceTags.Repositories.ServiceRepository[0]
+      Update Service
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p2='?' (DbType = Int32), @p0='?' (Size = 250), @p1='?' (Size = 80)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Service] SET [description] = @p0, [name] = @p1
+      OUTPUT 1
+      WHERE [id] = @p2;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+  після Update: Опис оновлено через репозиторій
+info: PriceTags.Repositories.ServiceRepository[0]
+      GetById Service 7: True
+info: PriceTags.Repositories.ServiceRepository[0]
+      Delete Service 7
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      DELETE FROM [Service]
+      OUTPUT 1
+      WHERE [id] = @p0;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [s].[id], [s].[description], [s].[name]
+      FROM [Service] AS [s]
+      WHERE [s].[id] = @p
+info: PriceTags.Repositories.ServiceRepository[0]
+      GetById Service 7: False
+  після Delete: запису немає
+
+Product: Add, GetAll, GetById, Update, Delete
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[id], [c].[name]
+      FROM [Category] AS [c]
+info: PriceTags.Repositories.CategoryRepository[0]
+      GetAll Category: 10
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[id], [p].[name]
+      FROM [Producer] AS [p]
+info: PriceTags.Repositories.ProducerRepository[0]
+      GetAll Producer: 15
+info: PriceTags.Repositories.ProductRepository[0]
+      Add Product
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Currency), @p5='?' (Size = 50), @p6='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Product] ([id_category], [id_discount], [id_ordering], [id_producer], [price_EUR], [product_type], [quantity])
+      OUTPUT INSERTED.[id]
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6);
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[id], [p].[id_category], [p].[id_discount], [p].[id_ordering], [p].[id_producer], [p].[price_EUR], [p].[product_type], [p].[quantity]
+      FROM [Product] AS [p]
+info: PriceTags.Repositories.ProductRepository[0]
+      GetAll Product: 32
+info: PriceTags.Repositories.ProductRepository[0]
+      GetById Product 32: True
+  після Add: id=32, у таблиці 32, «CRUD-DEMO iC60N 6A»
+info: PriceTags.Repositories.ProductRepository[0]
+      Update Product
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@p7='?' (DbType = Int32), @p0='?' (DbType = Int32), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Int32), @p4='?' (DbType = Currency), @p5='?' (Size = 50), @p6='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Product] SET [id_category] = @p0, [id_discount] = @p1, [id_ordering] = @p2, [id_producer] = @p3, [price_EUR] = @p4, [product_type] = @p5, [quantity] = @p6
+      OUTPUT 1
+      WHERE [id] = @p7;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: PriceTags.Repositories.ProductRepository[0]
+      GetById Product 32: True
+  після Update: qty=25, price=11,90
+info: PriceTags.Repositories.ProductRepository[0]
+      Delete Product 32
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      DELETE FROM [Product]
+      OUTPUT 1
+      WHERE [id] = @p0;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[id], [p].[id_category], [p].[id_discount], [p].[id_ordering], [p].[id_producer], [p].[price_EUR], [p].[product_type], [p].[quantity]
+      FROM [Product] AS [p]
+      WHERE [p].[id] = @p
+info: PriceTags.Repositories.ProductRepository[0]
+      GetById Product 32: False
+  після Delete: запису немає
+
+Транзакція: Delivery + Warranty одним ExecuteInTransaction
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[id], [p].[id_category], [p].[id_discount], [p].[id_ordering], [p].[id_producer], [p].[price_EUR], [p].[product_type], [p].[quantity]
+      FROM [Product] AS [p]
+info: PriceTags.Repositories.ProductRepository[0]
+      GetAll Product: 31
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[id], [s].[name]
+      FROM [Supplier] AS [s]
+info: PriceTags.Repositories.SupplierRepository[0]
+      GetAll Supplier: 8
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Add Delivery
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Add Warranty
+warn: Microsoft.EntityFrameworkCore.Database.Transaction[30004]
+      Savepoints are disabled because Multiple Active Result Sets (MARS) is enabled. If 'SaveChanges' fails, then the transaction cannot be automatically rolled back to a known clean state. Instead, the transaction should be rolled back by the application before retrying 'SaveChanges'. See https://go.microsoft.com/fwlink/?linkid=2149338 for more information and examples. To identify the code which triggers this warning, call 'ConfigureWarnings(w => w.Throw(SqlServerEventId.SavepointsDisabledBecauseOfMARS))'.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Date), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Currency), @p4='?' (DbType = Int32), @p5='?' (DbType = Int32), @p6='?' (DbType = Currency), @p7='?' (DbType = Int32), @p8='?' (DbType = Date)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [Delivery] ([date_of_delivery], [id_product], [id_supplier], [price_EUR], [quantity])
+      OUTPUT INSERTED.[id]
+      VALUES (@p0, @p1, @p2, @p3, @p4);
+      INSERT INTO [Warranty] ([id_product], [price_EUR], [quantity], [warranty_end_date])
+      OUTPUT INSERTED.[id]
+      VALUES (@p5, @p6, @p7, @p8);
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 2 записів
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      Транзакцію зафіксовано
+info: PriceTags.Repositories.DeliveryRepository[0]
+      GetById Delivery 16: True
+info: PriceTags.Repositories.WarrantyRepository[0]
+      GetById Warranty 13: True
+  зафіксовано разом: поставка 16, гарантія 13
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Update Delivery
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p5='?' (DbType = Int32), @p0='?' (DbType = Date), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32), @p3='?' (DbType = Currency), @p4='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Delivery] SET [date_of_delivery] = @p0, [id_product] = @p1, [id_supplier] = @p2, [price_EUR] = @p3, [quantity] = @p4
+      OUTPUT 1
+      WHERE [id] = @p5;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 1 записів
+info: PriceTags.Repositories.DeliveryRepository[0]
+      GetById Delivery 16: True
+  Update поставки: qty=6
+info: PriceTags.Repositories.DeliveryRepository[0]
+      Delete Delivery 16
+info: PriceTags.Repositories.WarrantyRepository[0]
+      Delete Warranty 13
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Int32), @p1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      DELETE FROM [Delivery]
+      OUTPUT 1
+      WHERE [id] = @p0;
+      DELETE FROM [Warranty]
+      OUTPUT 1
+      WHERE [id] = @p1;
+info: PriceTags.UnitOfWork.UnitOfWork[0]
+      SaveChanges: 2 записів
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [d].[id], [d].[date_of_delivery], [d].[id_product], [d].[id_supplier], [d].[price_EUR], [d].[quantity]
+      FROM [Delivery] AS [d]
+      WHERE [d].[id] = @p
+info: PriceTags.Repositories.DeliveryRepository[0]
+      GetById Delivery 16: False
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[id], [w].[id_product], [w].[price_EUR], [w].[quantity], [w].[warranty_end_date]
+      FROM [Warranty] AS [w]
+      WHERE [w].[id] = @p
+info: PriceTags.Repositories.WarrantyRepository[0]
+      GetById Warranty 13: False
+  Delete обох: поставка видалена, гарантія видалена
+PS D:\IT STEP\2026-01-24\PriceTags>

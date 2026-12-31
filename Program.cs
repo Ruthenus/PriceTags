@@ -4,6 +4,7 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using PriceTags.Models;
 using PriceTags.UnitOfWork;
+using PriceTags.Seed;
 
 // Точка входу консольного застосунку з Dependency Injection та Generic Host.
 // https://learn.microsoft.com/en-us/dotnet/core/extensions/generic-host
@@ -43,5 +44,7 @@ using var scope = host.Services.CreateScope();
 var uow = scope.ServiceProvider.GetRequiredService<IUnitOfWork>();
 
 // Отримує всі товари через репозиторій Products.
-var products = uow.Products.GetAll();
-Console.WriteLine($"Товарів у базі: {products.Count}");
+// var products = uow.Products.GetAll();
+// Console.WriteLine($"Товарів у базі: {products.Count}");
+ElectricalCatalogSeeder.SeedIfEmpty(uow);
+ElectricalCatalogSeeder.DemonstrateCrud(uow);
